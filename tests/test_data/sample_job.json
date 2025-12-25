@@ -1,0 +1,41 @@
+{
+  "title": "Senior React Developer",
+  "company": "TechCorp",
+  "location": "Remote",
+  "salary_range": "$150,000 - $200,000",
+  "experience_level": "Senior (5+ years)",
+  "employment_type": "Full-time",
+  
+  "requirements": {
+    "must_have": [
+      "5+ years React experience",
+      "TypeScript proficiency",
+      "Experience with state management (Redux, MobX, or similar)",
+      "Strong understanding of REST APIs",
+      "Experience with testing frameworks"
+    ],
+    "nice_to_have": [
+      "Next.js experience",
+      "GraphQL knowledge",
+      "AWS or cloud platform experience",
+      "Team leadership experience",
+      "Open source contributions"
+    ]
+  },
+  
+  "responsibilities": [
+    "Build and maintain React applications",
+    "Write clean, maintainable code",
+    "Participate in code reviews",
+    "Mentor junior developers",
+    "Collaborate with product and design teams"
+  ],
+  
+  "scoring_weights": {
+    "technical_skills": 40,
+    "experience_years": 25,
+    "leadership": 15,
+    "culture_fit": 10,
+    "education": 10
+  }
+}

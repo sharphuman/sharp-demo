@@ -1,0 +1,84 @@
+SARAH CHEN
+Senior Software Engineer
+
+Email: sarah.chen@email.com
+Phone: (555) 123-4567
+Location: San Francisco, CA
+LinkedIn: linkedin.com/in/sarahchen
+GitHub: github.com/sarahchen
+
+================================================================================
+SUMMARY
+================================================================================
+
+Senior Software Engineer with 6+ years of experience building scalable web 
+applications. Expertise in React, TypeScript, Node.js, and cloud infrastructure.
+Passionate about clean code, user experience, and mentoring junior developers.
+
+================================================================================
+EXPERIENCE
+================================================================================
+
+SENIOR SOFTWARE ENGINEER | TechCorp Inc. | San Francisco, CA
+March 2021 - Present
+
+• Led development of customer-facing dashboard serving 50K+ daily active users
+• Reduced page load time by 60% through code splitting and lazy loading
+• Mentored team of 4 junior developers, conducting weekly code reviews
+• Implemented CI/CD pipeline reducing deployment time from 2 hours to 15 minutes
+• Tech stack: React, TypeScript, GraphQL, PostgreSQL, AWS
+
+SOFTWARE ENGINEER | StartupXYZ | San Francisco, CA  
+June 2019 - February 2021
+
+• Built real-time collaboration features using WebSockets
+• Designed and implemented RESTful APIs serving 1M+ requests/day
+• Migrated legacy jQuery codebase to React, improving developer productivity
+• Collaborated with design team to implement responsive UI components
+• Tech stack: React, Node.js, MongoDB, Redis, Docker
+
+JUNIOR SOFTWARE ENGINEER | WebAgency Co. | Oakland, CA
+August 2017 - May 2019
+
+• Developed client websites and web applications
+• Implemented responsive designs from Figma mockups
+• Wrote unit tests achieving 85% code coverage
+• Tech stack: JavaScript, HTML/CSS, PHP, MySQL
+
+================================================================================
+SKILLS
+================================================================================
+
+Languages: TypeScript, JavaScript, Python, SQL, HTML/CSS
+Frontend: React, Next.js, Redux, Tailwind CSS, Webpack
+Backend: Node.js, Express, GraphQL, REST APIs
+Databases: PostgreSQL, MongoDB, Redis
+Cloud: AWS (EC2, S3, Lambda, RDS), Docker, Kubernetes
+Tools: Git, GitHub Actions, Jest, Cypress, Figma
+
+================================================================================
+EDUCATION
+================================================================================
+
+BACHELOR OF SCIENCE IN COMPUTER SCIENCE
+University of California, Berkeley | 2017
+GPA: 3.7/4.0
+
+================================================================================
+CERTIFICATIONS
+================================================================================
+
+• AWS Certified Solutions Architect - Associate (2023)
+• Google Cloud Professional Data Engineer (2022)
+
+================================================================================
+PROJECTS
+================================================================================
+
+Open Source Contributions:
+• Contributor to React Testing Library (50+ commits)
+• Maintainer of popular npm package with 10K+ weekly downloads
+
+Personal Projects:
+• Built AI-powered recipe generator using OpenAI API
+• Created VS Code extension with 5K+ installs

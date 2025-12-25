@@ -1,0 +1,10 @@
+# Railway / Nixpacks configuration
+
+[phases.setup]
+nixPkgs = ["python311", "gcc"]
+
+[phases.install]
+cmds = ["pip install --upgrade pip", "pip install -r requirements.txt"]
+
+[start]
+cmd = "streamlit run app.py --server.port ${PORT:-8501} --server.address 0.0.0.0 --server.headless true"

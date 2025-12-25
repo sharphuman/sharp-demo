@@ -1,0 +1,24 @@
+# Sharp Recruit v3.5 - Dependencies
+# Railway Build - Pin versions to avoid conflicts
+
+streamlit==1.32.0
+supabase==2.4.0
+anthropic==0.18.1
+
+# File processing
+python-docx==0.8.11
+PyPDF2==3.0.1
+openpyxl==3.1.2
+pandas==2.0.3
+
+# Utilities
+python-dateutil==2.8.2
+requests==2.31.0
+PyJWT==2.8.0
+
+# Required by supabase
+httpx>=0.24.0
+gotrue>=1.0.0
+postgrest>=0.10.0
+realtime>=1.0.0
+storage3>=0.5.0
